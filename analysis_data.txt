@@ -1,0 +1,90 @@
+rows = 8807
+columns = 12
+
+column names = [ 0   show_id 
+                 1   type           
+                 2   title        
+                 3   director     
+                 4   cast         
+                 5   country      
+                 6   date_added   
+                 7   release_year
+                 8   rating       
+                 9   duration     
+                 10  listed_in    
+                 11  description]
+
+Data type = int64 (1 column) string ( 11 column )
+Memory usage : 7.8 MB
+
+
+    year_added     type  count
+0       2008.0    Movie      1
+1       2008.0  TV Show      1
+2       2009.0    Movie      2
+3       2010.0    Movie      1
+4       2011.0    Movie     13
+5       2012.0    Movie      3
+6       2013.0    Movie      6
+7       2013.0  TV Show      4
+8       2014.0    Movie     19
+9       2014.0  TV Show      4
+10      2015.0    Movie     56
+11      2015.0  TV Show     17
+12      2016.0    Movie    253
+13      2016.0  TV Show    165
+14      2017.0    Movie    839
+15      2017.0  TV Show    325
+16      2018.0    Movie   1237
+17      2018.0  TV Show    388
+18      2019.0    Movie   1424
+19      2019.0  TV Show    575
+20      2020.0    Movie   1284
+21      2020.0  TV Show    594
+22      2021.0    Movie    993
+23      2021.0  TV Show    505
+
+genere volatility
+                     genere_list     std_dev
+16          International Movies  283.022889
+12                        Dramas  248.860090
+7                       Comedies  176.579979
+17        International TV Shows  123.332304
+0             Action & Adventure   89.084130
+10                 Documentaries   80.785656
+15            Independent Movies   75.422619
+34                     TV Dramas   69.830947
+24               Romantic Movies   66.957698
+4       Children & Family Movies   64.724170
+41                     Thrillers   59.804775
+33                   TV Comedies   50.894148
+8                 Crime TV Shows   44.581386
+18                      Kids' TV   39.775935
+14                 Horror Movies   38.600518
+22              Music & Musicals   35.950114
+11                    Docuseries   32.832910
+30               Stand-Up Comedy   30.595933
+25             Romantic TV Shows   28.913665
+23                    Reality TV   28.352543
+26              Sci-Fi & Fantasy   26.202167
+29                 Sports Movies   19.924580
+3               British TV Shows   17.008401
+19               Korean TV Shows   16.501515
+6                 Classic Movies   15.895492
+32         TV Action & Adventure   15.187714
+2                   Anime Series   15.055453
+28     Spanish-Language TV Shows   14.380542
+36                  TV Mysteries   10.091545
+20                  LGBTQ Movies    9.795529
+37           TV Sci-Fi & Fantasy    8.497899
+9                    Cult Movies    8.355209
+35                     TV Horror    8.056349
+13          Faith & Spirituality    7.846746
+40                 Teen TV Shows    7.737355
+1                 Anime Features    6.735478
+21                        Movies    5.890367
+31  Stand-Up Comedy & Talk Shows    5.765249
+27           Science & Nature TV    5.255383
+39                  TV Thrillers    5.142416
+5              Classic & Cult TV    2.509980
+38                      TV Shows    1.211060

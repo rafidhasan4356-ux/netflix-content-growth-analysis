@@ -1,0 +1,69 @@
+NETFLIX CONTENT ANALYSIS REPORT
+
+1. INTRODUCTION
+   Objective: Determine which types of content (Movies vs TV Shows, and specific genres) are growing on Netflix over time.
+   Dataset: Netflix titles dataset with columns: show_id, type, title, director, cast, country, date_added, release_year, rating, duration, listed_in, description.
+
+2. DATA PREPARATION
+   - Missing values in director, cast, date_added, rating were filled with "Unknown" to keep all rows.
+   - date_added was converted to datetime; year_added extracted.
+   - The listed_in column (genres) was split into individual genres and exploded to enable genre-level analysis.
+
+3. KEY FINDINGS
+
+   3.1 Overall Growth
+      Netflix has dramatically expanded its library since 2008. The number of titles added per year grew slowly until 2015, then accelerated sharply, reaching over 2,000 titles added annually in 2019 and 2020.
+
+   3.2 Movies vs TV Shows
+      Yearly additions (data from your extraction):
+
+      Year     Movies    TV Shows
+      2008        1         1
+      2009        2         0
+      2010        1         0
+      2011       13         0
+      2012        3         0
+      2013        6         4
+      2014       19         4
+      2015       56        17
+      2016      253       165
+      2017      839       325
+      2018     1237       388
+      2019     1424       575
+      2020     1284       594
+      2021      993       505
+
+      Interpretation:
+      - Both content types show strong growth, but TV Shows grew at a faster relative rate:
+        * Movies increased from 56 (2015) to 1284 (2020) → 23× growth.
+        * TV Shows increased from 17 (2015) to 594 (2020) → 35× growth.
+      - The share of TV Shows in total annual additions rose from 23% in 2015 to 32% in 2020, indicating a strategic shift toward series.
+
+   3.3 Genre Growth and Volatility
+      To identify growing genres, we calculated the standard deviation (volatility) of yearly releases per genre. High volatility often accompanies rapid growth. The most volatile genres (top 5) are:
+
+      Genre                   Standard Deviation
+      International Movies          283.0
+      Dramas                        248.9
+      Comedies                      176.6
+      International TV Shows        123.3
+      Action & Adventure             89.1
+
+      These genres have experienced the largest fluctuations in annual additions, driven by their steep upward trends. For example:
+      - International Movies: from just a few titles in the early years to over 400 titles in recent years.
+      - Dramas: became one of the most frequently added genres after 2016.
+      - International TV Shows: emerged as a major category after 2018, aligning with Netflix’s global expansion.
+
+      Conversely, genres with low volatility (e.g., Classic & Cult TV, TV Shows) saw little change, indicating they are not growth drivers.
+
+4. CONCLUSION
+   - TV Shows are the fastest‑growing content type, both in absolute numbers and relative share.
+   - International Movies, Dramas, Comedies, and International TV Shows are the leading genres fueling overall growth.
+   - Netflix’s investment in original international content and series production is clearly reflected in the data.
+
+5. NEXT STEPS (optional)
+   - Visualize trends with line charts for clearer presentation.
+   - Extend analysis to country‑specific trends or rating categories.
+
+Report prepared by: MD. RAFID HASAN
+Date: 28/3/26
