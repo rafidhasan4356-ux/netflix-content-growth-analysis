@@ -61,9 +61,7 @@ NETFLIX CONTENT ANALYSIS REPORT
    - International Movies, Dramas, Comedies, and International TV Shows are the leading genres fueling overall growth.
    - Netflix’s investment in original international content and series production is clearly reflected in the data.
 
-5. NEXT STEPS (optional)
-   - Visualize trends with line charts for clearer presentation.
-   - Extend analysis to country‑specific trends or rating categories.
+
 
 Report prepared by: MD. RAFID HASAN
 Date: 28/3/26
